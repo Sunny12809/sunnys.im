@@ -1,60 +1,68 @@
 <html>
 
-    <head>
-          <title>Holy Page</title>
+<head>
+          <title>Evil</title>
 
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+          <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Michroma&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 
-    </head>
+</head>
 
-    <body class="mainbody">
 
-        <div class="nav">
 
-            <div class="navbuttons">
+<body class="theBody" style="background: radial-gradient(circle at 50% 50%, #309b8b, #2c968b, #28918a, #268b89, #258687, #258185, #257b83, #277680, #28717d, #2a6b7a, #2b6676, #2d6172);">
+
+        <div class="navBar">
+
+            <div class="navButtons">
                 <a href="index.html">Home</a>
-                <a href="Page1.html">Types of Cats</a>
-                <a href="Page2.html">Friends Cats</a>
+                <a href="Game.html">Game</a>
+                <a href="Evidence.html">Evidence</a>
             </div>
 
-            <div class="navtextholder">
-                <h1 class="navtext">Secret🤫</h1>
+            <div class="logoHolder">
+                <img src="logoFAKE.png"></img>
             </div>
 
         </div>
 
-        <div class="maindiv">
-
-            <h1>You have found the holy page!!! °o°</h1>
-            <h2>Free V-bucks below 😈😈😈🤫😱✨🐈</h2>
-            <iframe style="width: 75%; aspect-ratio: 120/61;" src="https://www.youtube.com/embed/kZjl6HdE7gc" title="The betrayal - The fall of the Chezgnom empire" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="mainDiv">
             
+                <div class="sideBySideDiv">
 
+                    <div class="textDiv">
+                        <h1>WALES</h1>
+                        <p>Some Interesting Text.</p>
+                        <h1>WALES</h1>
+                        <p>More Text maybeee</p>
+                    </div>
+
+                    <div class="imageDiv">
+                       <img src="cat eat.jpeg">
+                    </div>
+
+                </div>
         </div>
 
-        <style type="text/css">
-            .mainbody {
+                <style type="text/css">
+            .theBody {
                 margin: 0px;
+                transition: 2s ease-in-out;
                 background: radial-gradient(circle at 50% 50%, #ffdb99, #d8ba84, #b29a6f, #8e7b5a, #6b5d47, #4a4134, #353028, #2c2721, #221f1b, #191714, #0f0e0c, #000000);
+                max-width: 100%;
+                overflow-x: hidden;
             }
-
-            .maindiv{
-                padding-top: 5rem;
-                justify-content: center;
-            }
-
-            .nav {
-                background: linear-gradient(90deg, #d7bf9d77, #dbc19d77, #dec49d77, #e2c69d77, #e5c89d77, #e8cb9e77, #e6c89977, #debf9077, #d5b78877, #caae8277, #bfa47c77, #b29b7877);
+            .navBar {
+                background-color: #2ed131;
                 overflow: hidden;
                 white-space: nowrap;
                 padding: 0px;
                 width: 100%;
-                position: fixed;
+                display: flex;
+                justify-content: space-between;
             }
-
-            .navbuttons a {
+            .navButtons a {
                 float: left;
                 color: white;
                 text-align: center;
@@ -66,7 +74,7 @@
                 margin-left: 0.75%;
                 margin-top: 0.75rem;
                 margin-bottom: 0.75rem;
-                background-color: rgba(210, 163, 110, 0.4);
+                background-color: #00000033;
                 border-radius: 0.9rem;
                 border-color: black;
                 border-width: 0.15rem;
@@ -76,60 +84,107 @@
                 transition-duration: 0.7s;
                 transition-timing-function: ease-in-out;
              }
-
-             
-            .navbuttons a:hover {
+            .navButtons a:hover {
                 font-size: 2.1rem;
                 font-weight: 700;
                 margin-left: 2.75%;
                 padding: 1vw;
-                background-color: rgba(210, 163, 110, 0.5);
+                background-color: #0000004D;
                 margin-bottom: 0.375rem;
                 margin-top: 0.375rem;
                 border-width: 0.25rem;
                 transition-duration: 0.7s;
                 transition-timing-function: ease-in-out;
             }
-
-            .navtextholder {
+            .navButtons {
+                width: 90%;
+            }
+            .sideBySideDiv {
+                display: flex;
+                justify-content: center;
+            }
+            .logoHolder {
                 float: right;
                 margin: 0px;
                 padding: 0px;
-                width: 20%;
                 align-items: center;
                 height: 5.85rem;
-                background-color: rgba(0, 0, 0, 0.75);
+                aspect-ratio: 1 / 1;
+                transition-duration: 0.7s;
+                transition-timing-function: ease-in-out;
+            }
+            .logoHolder img {
+                height: 5.85rem;
+                aspect-ratio: 1 / 1;
+                object-fit: cover;
+                transition-duration: 0.7s;
+                transition-timing-function: ease-in-out;
+            }
+            .logoHolder img:hover {
+                height: 7rem;
+                transition-duration: 0.7s;
+                transition-timing-function: ease-in-out;
+            }
+            .logoHolder:hover {
+                height: 7rem;
+                transition-duration: 0.7s;
+                transition-timing-function: ease-in-out;
+            }
+            .imageDiv {
+                margin: 0px;
+                padding: 3vw;
+                float: left;
             }
 
-            .navtext {
-                font-size: 2.15rem;
+            .textDiv {
+                width: 40%;
+                margin: 0px;
+                padding: 3vw;
+                float: right;
+            }
+
+            .imageDiv img {
+                border-radius: 20px;
+                width: 60vh;
+                float: right;
+                transition-duration: 0.7s;
+                transition-timing-function: ease-in-out;
+            }
+            .imageDiv img:hover {
+                width: 70vh;
+                transition-duration: 0.7s;
+                transition-timing-function: ease-in-out;
+            }
+
+            .textDiv h1 {
+                font-size: 3.4rem;
+                margin-top: 0px;
+                margin-bottom: 0px;
                 color: white;
-                height: 100%;
-                text-align: center;
-                margin: auto;
-                font-family: "Funnel Sans", serif;
-                top: 50%;
-                transform: translateY(25%);
+                font-family: 'Times New Roman', serif;
+                transition-duration: 0.4s;
+                transition-timing-function: ease-in-out;
+            }
+            .textDiv h1:hover {
+                font-size: 3.7rem;
+                transition-duration: 0.4s;
+                transition-timing-function: ease-in-out;
             }
 
-            .maindiv h1 {
+            .textDiv p {
+                font-size: 2rem;
+                margin-top: 6px;
+                margin-bottom: 3px;
                 color: white;
-                font-family: "Funnel Sans", serif;
-                font-size: 5vw;
-                
+                font-family: "Nunito", sans-serif;
+                transition-duration: 0.7s;
+                transition-timing-function: ease-in-out;
             }
-            .maindiv h2 {
-                color: white;
-                font-family: "Funnel Sans", serif;
-                font-size: 2vw;
+            .textDiv p:hover {
+                font-size: 2.2rem;
+                transition-duration: 0.4s;
+                transition-timing-function: ease-in-out;
             }
-
-
         </style>
 
-    </body>
-
 </html>
-
-
-
